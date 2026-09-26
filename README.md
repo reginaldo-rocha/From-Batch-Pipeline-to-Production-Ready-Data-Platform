@@ -2,6 +2,9 @@
 
 ## From Batch Pipeline to Production-Ready Data Platform
 
+<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/a7f1cbbf-d218-49e0-812f-b4ab480039a7" />
+
+
 Este projeto demonstra a evolução de uma arquitetura de Engenharia de Dados
 desde uma primeira implementação funcional até uma plataforma preparada
 para ambientes de produção.
